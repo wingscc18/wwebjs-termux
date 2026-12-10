@@ -1,4 +1,9 @@
-# wwebjs-termux
+pkg update -y
+pkg install git nodejs-lts -y
+git clone https://github.com/wingscc18/wwebjs-termux
+cd wwebjs-termux
+chmod +x setup-wa-termux.sh
+./setup-wa-termux.sh# wwebjs-termux
 
 Bot base de WhatsApp Web con `whatsapp-web.js`, preparado para Termux usando Chromium instalado por paquetes.
 
